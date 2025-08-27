@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on NEParis.com</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on NEParis.com</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 14 Jan 2024 07:07:07 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>http://localhost:1313/posts/my-first-post/</link>
+      <pubDate>Sun, 14 Jan 2024 07:07:07 +0100</pubDate>
+      <guid>http://localhost:1313/posts/my-first-post/</guid>
+      <description>&lt;p&gt;This is my first attempt at creating content via Hugho. I have already found that I need to figure out why the commands, like &lt;code&gt;hugo version&lt;/code&gt; will not work within the Visual Studio terminal.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
